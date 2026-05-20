@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fondo con degradado exacto */
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(
+        180deg,
+        #bfe3e8 0%,
+        #cfeee3 50%,
+        #e6f6f2 100%
+    );
+    position: relative;
+    overflow: hidden;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    background: linear-gradient(180deg, #7fc6de, #6bb6d6);
+}
+
+.back-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #000;
+    background: transparent;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.nav-text {
+    flex: 1;
+    height: 40px;
+    background-color: #fff;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+}
+
+/* Contenido */
+
+.container {
+    display: flex;
+    flex-direction: column;   /* uno arriba del otro */
+    align-items: center;      /* centrados horizontalmente */
+    margin-top: 40px;
+    gap: 15px;                /* espacio entre elementos */
+    position: relative;
+    z-index: 1;
+}
+
+
+.container h2 {
+    color: #2c6fb0;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+.input-field {
+    width: 80%;
+    max-width: 320px;
+    height: 45px;
+    border-radius: 25px;
+    border: none;
+    margin-bottom: 15px;
+    padding: 0 20px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* Botón */
+.submit-btn {
+    background-color: #3cb878;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 35px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+logo {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.logo img {
+    width: 220px;       /* tamaño del logo */
+    max-width: 80%;
+    height: auto;       /* mantiene proporción */
+}
+
+
+/* Círculos decorativos */
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, #3b5ba9, #1c2c5b);
+}
+
+.circle-left {
+    width: 120px;
+    height: 120px;
+    bottom: 80px;
+    left: -40px;
+}
+
+.circle-right {
+    width: 160px;
+    height: 160px;
+    top: 200px;
+    right: -60px;
+}
